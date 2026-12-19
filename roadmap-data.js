@@ -478,10 +478,44 @@ window.ROADMAP_DATA = {
     { title: "Phil's Lab", author: "Philip Salmony", category: "YouTube", level: "master", free: true, url: "https://www.youtube.com/@PhilsLab", note: "STM32, KiCad PCB design, DSP & real embedded engineering." },
 
     // Docs & Tools
-    { title: "LearnCpp.com", author: "Community", category: "Reference", level: "beginner", free: true, url: "https://www.learncpp.com/", note: "Best structured free modern C++ reference." },
+    { title: "LearnCpp.com", author: "Community", category: "Site", level: "beginner", free: true, url: "https://www.learncpp.com/", note: "Best structured free modern C++ guide." },
+    { title: "Seeing Theory (Brown University)", author: "Brown Univ.", category: "Site", level: "beginner", free: true, url: "https://seeing-theory.brown.edu/", note: "Interactive visual intuition for probability & statistics." },
+    { title: "Kaggle Learn Micro-Courses", author: "Kaggle", category: "Site", level: "beginner", free: true, url: "https://www.kaggle.com/learn", note: "Free bite-sized Python, ML & Computer Vision practice." },
+    { title: "Jay Alammar's Visual ML Blog", author: "Jay Alammar", category: "Site", level: "intermediate", free: true, url: "https://jalammar.github.io/", note: "Illustrated guides to Transformers, CNNs & Attention." },
+    { title: "Chris Olah's Blog", author: "Christopher Olah", category: "Site", level: "intermediate", free: true, url: "https://colah.github.io/", note: "Classic visual intuition for neural networks & LSTMs." },
+    { title: "Distill.pub", author: "ML Research Community", category: "Site", level: "intermediate", free: true, url: "https://distill.pub/", note: "Interactive, visual machine learning research articles." },
+    { title: "Lil'Log (Lilian Weng)", author: "Lilian Weng", category: "Site", level: "advanced", free: true, url: "https://lilianweng.github.io/", note: "Deep technical writeups on RL, Agents, Diffusion & Robotics." },
+    { title: "OpenAI Spinning Up in Deep RL", author: "OpenAI", category: "Site", level: "intermediate", free: true, url: "https://spinningup.openai.com/", note: "Clear free guide + clean code for Deep RL algorithms." },
+    { title: "Hugging Face Learn", author: "Hugging Face", category: "Site", level: "intermediate", free: true, url: "https://huggingface.co/learn", note: "Free interactive courses on Deep RL, Vision, Agents & Robotics." },
+    { title: "Random Nerd Tutorials (ESP32)", author: "Rui & Sara Santos", category: "Site", level: "intermediate", free: true, url: "https://randomnerdtutorials.com/projects-esp32/", note: "Clear wiring diagrams & code for every ESP32 sensor." },
+    { title: "Automatic Addison", author: "Addison Sears-Collins", category: "Site", level: "advanced", free: true, url: "https://automaticaddison.com/", note: "Practical step-by-step ROS 2, Nav2 & SLAM tutorials." },
     { title: "PyTorch Official Docs & Tutorials", author: "PyTorch", category: "Reference", level: "intermediate", free: true, url: "https://pytorch.org/tutorials/", note: "Primary reference for GPU training & RL." },
-    { title: "Random Nerd Tutorials (ESP32)", author: "Rui & Sara Santos", category: "Reference", level: "intermediate", free: true, url: "https://randomnerdtutorials.com/projects-esp32/", note: "Clear wiring diagrams & code for every ESP32 sensor." },
     { title: "ROS 2 Jazzy Documentation", author: "Open Robotics", category: "Reference", level: "advanced", free: true, url: "https://docs.ros.org/en/jazzy/", note: "Official ROS 2 tutorials & API docs." },
-    { title: "Hugging Face LeRobot", author: "Hugging Face", category: "Reference", level: "master", free: true, url: "https://github.com/huggingface/lerobot", note: "Modern open-source library for real-world robot learning." }
+
+    // GitHub Repositories
+    { title: "AtsushiSakai/PythonRobotics", author: "GitHub Repo", category: "GitHub Repo", level: "beginner", free: true, url: "https://github.com/AtsushiSakai/PythonRobotics", note: "Pure Python algorithms for A*, RRT*, SLAM, EKF, PID & MPC." },
+    { title: "karpathy/micrograd", author: "GitHub Repo", category: "GitHub Repo", level: "beginner", free: true, url: "https://github.com/karpathy/micrograd", note: "Tiny autograd engine in ~100 lines of Python to master backprop." },
+    { title: "karpathy/nanoGPT", author: "GitHub Repo", category: "GitHub Repo", level: "intermediate", free: true, url: "https://github.com/karpathy/nanoGPT", note: "Minimal, readable Transformer/GPT implementation in PyTorch." },
+    { title: "DLR-RM/stable-baselines3", author: "GitHub Repo", category: "GitHub Repo", level: "intermediate", free: true, url: "https://github.com/DLR-RM/stable-baselines3", note: "Clean, reliable PyTorch RL algorithms (DQN, PPO, SAC)." },
+    { title: "Farama-Foundation/Gymnasium", author: "GitHub Repo", category: "GitHub Repo", level: "intermediate", free: true, url: "https://github.com/Farama-Foundation/Gymnasium", note: "Standard Python API for RL environments." },
+    { title: "ultralytics/ultralytics", author: "GitHub Repo", category: "GitHub Repo", level: "intermediate", free: true, url: "https://github.com/ultralytics/ultralytics", note: "Fast YOLO object detection, segmentation & pose tracking." },
+    { title: "espressif/esp-idf", author: "GitHub Repo", category: "GitHub Repo", level: "intermediate", free: true, url: "https://github.com/espressif/esp-idf", note: "Official C/C++ embedded framework for ESP32 chips." },
+    { title: "google-deepmind/mujoco", author: "GitHub Repo", category: "GitHub Repo", level: "advanced", free: true, url: "https://github.com/google-deepmind/mujoco", note: "Fast open-source 3D physics engine for robotics & RL." },
+    { title: "ros2/ros2", author: "GitHub Repo", category: "GitHub Repo", level: "advanced", free: true, url: "https://github.com/ros2/ros2", note: "Official Robot Operating System 2 core repository." },
+    { title: "huggingface/lerobot", author: "GitHub Repo", category: "GitHub Repo", level: "master", free: true, url: "https://github.com/huggingface/lerobot", note: "Modern open-source library for real-world robot imitation learning." },
+    { title: "kiloreux/awesome-robotics", author: "GitHub Repo", category: "GitHub Repo", level: "beginner", free: true, url: "https://github.com/kiloreux/awesome-robotics", note: "Curated index of robotics libraries, datasets & tools." },
+    { title: "nhivp/Awesome-Embedded", author: "GitHub Repo", category: "GitHub Repo", level: "beginner", free: true, url: "https://github.com/nhivp/Awesome-Embedded", note: "Curated list of embedded systems, RTOS & MCU resources." },
+
+    // Free Research Pages & Labs
+    { title: "arXiv Robotics (cs.RO)", author: "arXiv Preprints", category: "Research", level: "advanced", free: true, url: "https://arxiv.org/list/cs.RO/recent", note: "Daily free robotics preprints directly from global labs." },
+    { title: "arXiv Machine Learning (cs.LG)", author: "arXiv Preprints", category: "Research", level: "advanced", free: true, url: "https://arxiv.org/list/cs.LG/recent", note: "Latest free machine learning research papers." },
+    { title: "arXiv Computer Vision (cs.CV)", author: "arXiv Preprints", category: "Research", level: "advanced", free: true, url: "https://arxiv.org/list/cs.CV/recent", note: "Latest free computer vision & perception papers." },
+    { title: "Hugging Face Daily Papers", author: "Hugging Face", category: "Research", level: "intermediate", free: true, url: "https://huggingface.co/papers", note: "Curated trending AI & robotics papers with community notes." },
+    { title: "OpenReview", author: "OpenReview.net", category: "Research", level: "master", free: true, url: "https://openreview.net/", note: "Free peer-reviewed papers & reviews for ICLR, CoRL & NeurIPS." },
+    { title: "Google DeepMind Research", author: "Google DeepMind", category: "Research", level: "advanced", free: true, url: "https://deepmind.google/research/", note: "Cutting-edge RL, MuJoCo & Robotics research articles." },
+    { title: "UC Berkeley BAIR Blog", author: "UC Berkeley", category: "Research", level: "advanced", free: true, url: "https://bair.berkeley.edu/blog/", note: "Accessible research blog from a top global RL & robotics lab." },
+    { title: "Stanford AI Lab (SAIL) Blog", author: "Stanford University", category: "Research", level: "advanced", free: true, url: "https://ai.stanford.edu/blog/", note: "Robotics manipulation, vision & foundation model research." },
+    { title: "MIT CSAIL Research", author: "MIT", category: "Research", level: "advanced", free: true, url: "https://www.csail.mit.edu/research", note: "AI, autonomy & robotics breakthroughs from MIT." },
+    { title: "ETH Zurich Robotic Systems Lab (RSL)", author: "ETH Zurich", category: "Research", level: "master", free: true, url: "https://rsl.ethz.ch/", note: "World-leading legged locomotion & field robotics research." }
   ]
 };
