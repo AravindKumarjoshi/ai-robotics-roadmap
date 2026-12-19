@@ -1,0 +1,10 @@
+# Local/OS files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Keep personal/copyrighted local PDFs out of public GitHub repo
+books/local-pdfs/
+*.epub
+*.pdf
+!books/public-notes/*.pdf
