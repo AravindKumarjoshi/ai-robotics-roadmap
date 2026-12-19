@@ -269,8 +269,8 @@ window.ROADMAP_DATA = {
             ],
             handsOnProject: "Implement an Extended Kalman Filter (EKF) fusing noisy wheel encoders + IMU.",
             resources: [
-              { title: "Modern Robotics (Kevin Lynch — Free Book & Coursera)", url: "https://hades.mech.northwestern.edu/index.php/Modern_Robotics", type: "Book" },
-              { title: "Probabilistic Robotics (Thrun, Burgard, Fox)", url: "http://www.probabilistic-robotics.org/", type: "Book" },
+              { title: "Modern Robotics (Kevin Lynch — Free Book & Coursera)", url: "https://modernrobotics.northwestern.edu/", type: "Book" },
+              { title: "Probabilistic Robotics (Thrun, Burgard, Fox)", url: "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/", type: "Book" },
               { title: "Cyrill Stachniss — Robotics Lectures (YouTube)", url: "https://www.youtube.com/@CyrillStachniss", type: "Video" }
             ]
           },
@@ -443,7 +443,7 @@ window.ROADMAP_DATA = {
             ],
             handsOnProject: "Build an end-to-end niche prototype (e.g., camera-based defect counter or smart plant/farm monitor).",
             resources: [
-              { title: "ROS Discourse Jobs", url: "https://discourse.ros.org/c/jobs/21", type: "Platform" }
+              { title: "ROS Discourse Jobs", url: "https://discourse.openrobotics.org/c/jobs/15", type: "Platform" }
             ]
           }
         ]
@@ -458,8 +458,8 @@ window.ROADMAP_DATA = {
     { title: "Dive into Deep Learning (d2l.ai)", author: "Zhang, Lipton, Li, Smola", category: "Book", level: "intermediate", free: true, url: "https://d2l.ai/", note: "Interactive PyTorch deep learning textbook." },
     { title: "Reinforcement Learning: An Introduction (2nd Ed.)", author: "Sutton & Barto", category: "Book", level: "intermediate", free: true, url: "http://incompleteideas.net/book/the-book-2nd.html", note: "The classic bible of RL—free PDF." },
     { title: "Making Embedded Systems (2nd Ed.)", author: "Elecia White", category: "Book", level: "intermediate", free: false, url: "https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/", note: "Practical embedded architecture & firmware habits." },
-    { title: "Modern Robotics: Mechanics, Planning, and Control", author: "Kevin Lynch & Frank Park", category: "Book", level: "advanced", free: true, url: "https://hades.mech.northwestern.edu/index.php/Modern_Robotics", note: "Free textbook + video series on kinematics & control." },
-    { title: "Probabilistic Robotics", author: "Thrun, Burgard, Fox", category: "Book", level: "advanced", free: false, url: "http://www.probabilistic-robotics.org/", note: "Essential for Kalman Filters, localization & SLAM." },
+    { title: "Modern Robotics: Mechanics, Planning, and Control", author: "Kevin Lynch & Frank Park", category: "Book", level: "advanced", free: true, url: "https://modernrobotics.northwestern.edu/", note: "Free textbook + video series on kinematics & control." },
+    { title: "Probabilistic Robotics", author: "Thrun, Burgard, Fox", category: "Book", level: "advanced", free: false, url: "https://mitpress.mit.edu/9780262201629/probabilistic-robotics/", note: "Essential for Kalman Filters, localization & SLAM." },
     { title: "Mastering the FreeRTOS Real Time Kernel", author: "Richard Barry", category: "Book", level: "master", free: true, url: "https://www.freertos.org/Documentation/00-Overview", note: "Free official RTOS engineering guide." },
 
     // Courses

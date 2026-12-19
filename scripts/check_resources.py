@@ -94,7 +94,8 @@ def check_single_url(url: str, timeout: int = 12) -> Dict[str, object]:
                 return {"url": url, "status": "OK", "code": code, "detail": f"HTTP {code}"}
         except urllib.error.HTTPError as e:
             code = e.code
-            if method == "HEAD" and code in (400, 403, 405, 501):
+            # Many modern web apps/SPAs (e.g. Kaggle) reject HEAD with 400/403/404/405; retry with GET.
+            if method == "HEAD" and code >= 400:
                 continue
             if code in (403, 429, 999):
                 return {"url": url, "status": "WARN", "code": code, "detail": f"HTTP {code} (bot-protected / rate-limited)"}

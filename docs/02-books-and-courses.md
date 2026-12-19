@@ -16,8 +16,8 @@
 - **Making Embedded Systems (2nd Ed.)** — Elecia White *(Paid)* — https://www.oreilly.com/library/view/making-embedded-systems/9781098151539/
 
 ### Advanced & Master
-- **Modern Robotics: Mechanics, Planning, and Control** — Kevin Lynch & Frank Park *(Free PDF + Videos)* — https://hades.mech.northwestern.edu/index.php/Modern_Robotics
-- **Probabilistic Robotics** — Thrun, Burgard, Fox *(SLAM & Kalman Filter classic)* — http://www.probabilistic-robotics.org/
+- **Modern Robotics: Mechanics, Planning, and Control** — Kevin Lynch & Frank Park *(Free PDF + Videos)* — https://modernrobotics.northwestern.edu/
+- **Probabilistic Robotics** — Thrun, Burgard, Fox *(SLAM & Kalman Filter classic)* — https://mitpress.mit.edu/9780262201629/probabilistic-robotics/
 - **Mastering the FreeRTOS Real Time Kernel** — Richard Barry *(Free Official PDF)* — https://www.freertos.org/Documentation/00-Overview
 
 ---

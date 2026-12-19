@@ -54,6 +54,7 @@ flowchart LR
 | [`docs/03-earning-and-portfolio-playbook.md`](./docs/03-earning-and-portfolio-playbook.md) | Realistic step-by-step plan to earn from AI/ML, Vision & Embedded |
 | [`docs/04-hardware-and-tools-guide.md`](./docs/04-hardware-and-tools-guide.md) | RTX 3050 CUDA setup, WSL2/ROS 2 guide, and budget ESP32 starter kit |
 | [`docs/05-weekly-radar.md`](./docs/05-weekly-radar.md) | **Auto-updated weekly** by GitHub Actions: link health, GitHub repo releases & fresh arXiv robotics/AI papers |
+| [`docs/06-git-github-industry-workflow.md`](./docs/06-git-github-industry-workflow.md) | Industry Git, GitHub Issues, Pull Requests & Branch Protection reference guide |
 | [`scripts/check_resources.py`](./scripts/check_resources.py) | Automated link checker, GitHub repo tracker & arXiv paper fetcher |
 | [`notes/`](./notes/README.md) | Personal study notes & summaries |
 | [`books/`](./books/README.md) | Reading list & local PDF folder (`books/local-pdfs/` is git-ignored) |
