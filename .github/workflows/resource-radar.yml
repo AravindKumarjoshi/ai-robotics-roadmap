@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 jobs:
   audit-and-update:
@@ -28,16 +29,33 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/check_resources.py
 
-      - name: Commit updated Weekly Resource Radar
+      - name: Open or update PR with refreshed Weekly Resource Radar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git diff --quiet docs/05-weekly-radar.md; then
             echo "No changes to docs/05-weekly-radar.md"
+            exit 0
+          fi
+
+          BRANCH="chore/weekly-resource-radar"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add docs/05-weekly-radar.md
+          git commit -m "chore(radar): update weekly link health, repo releases & arXiv papers"
+          git push --force origin "$BRANCH"
+
+          EXISTING=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number')
+          if [ -z "$EXISTING" ]; then
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(radar): weekly link health, repo releases & arXiv update" \
+              --body "Automated weekly update to \`docs/05-weekly-radar.md\`. Review and merge into \`main\` when ready!"
           else
-            git add docs/05-weekly-radar.md
-            git commit -m "chore(radar): update weekly link health, repo releases & arXiv papers"
-            git push
+            echo "Updated existing open PR #$EXISTING on branch $BRANCH"
           fi
 
       - name: Open or update GitHub Issue if broken links or archived repos found
@@ -54,7 +72,7 @@ jobs:
               `- **Broken links:** ${broken}`,
               `- **Archived GitHub repos:** ${archived}`,
               ``,
-              `See full details in [\`docs/05-weekly-radar.md\`](https://github.com/${context.repo.owner}/${context.repo.repo}/blob/main/docs/05-weekly-radar.md).`
+              `See full details in [\`docs/05-weekly-radar.md\`](https://github.com/${context.repo.owner}/${context.repo.repo}/blob/chore/weekly-resource-radar/docs/05-weekly-radar.md).`
             ].join("\n");
 
             const { data: issues } = await github.rest.issues.listForRepo({
