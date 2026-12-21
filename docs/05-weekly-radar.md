@@ -1,26 +1,33 @@
 # 05 — Weekly Resource Radar (Auto-Updated by GitHub Actions)
 
-> **Last updated:** `2026-12-19 13:24 UTC` · Automatically refreshed every **Monday at 06:00 UTC** via [`.github/workflows/resource-radar.yml`](../.github/workflows/resource-radar.yml).
+> **Last updated:** `2026-12-21 13:45 UTC` · Automatically refreshed every **Monday at 06:00 UTC** via [`.github/workflows/resource-radar.yml`](../.github/workflows/resource-radar.yml).
 
 ---
 
 ## 1. Link Health Summary
 
 - **Total unique URLs scanned:** 79
-- **Healthy (`OK`):** 74
-- **Bot-protected / Rate-limited (`WARN`, verify in browser):** 0
-- **Broken (`BROKEN`):** 5
+- **Healthy (`OK`):** 75
+- **Bot-protected / Rate-limited (`WARN`, verify in browser):** 1
+- **Broken (`BROKEN`):** 3
 - **Archived GitHub Repos:** 0
 
 ### Broken Links Requiring Attention
 
 | URL | Status | Found In |
 | :--- | :--- | :--- |
-| http://www.probabilistic-robotics.org/ | `HTTP 404` | `docs/02-books-and-courses.md, roadmap-data.js` |
-| https://discourse.ros.org/c/jobs/21 | `HTTP 404` | `roadmap-data.js` |
-| https://hades.mech.northwestern.edu/index.php/Modern_Robotics | `<urlopen error [Errno 111] Connection refused>` | `docs/02-books-and-courses.md, roadmap-data.js` |
-| https://www.kaggle.com/competitions | `HTTP 404` | `roadmap-data.js` |
-| https://www.kaggle.com/learn | `HTTP 404` | `docs/02-books-and-courses.md, roadmap-data.js` |
+| http://incompleteideas.net/book/the-book-2nd.html | `<urlopen error timed out>` | `docs/02-books-and-courses.md, roadmap-data.js` |
+| https://underactuated.mit.edu/ | `<urlopen error timed out>` | `docs/02-books-and-courses.md, roadmap-data.js` |
+| https://www.csail.mit.edu/research | `<urlopen error timed out>` | `docs/02-books-and-courses.md, roadmap-data.js` |
+
+<details>
+<summary>Bot-protected / rate-limited URLs (1 — normally work fine in a browser)</summary>
+
+| URL | Response |
+| :--- | :--- |
+| https://mitpress.mit.edu/9780262201629/probabilistic-robotics/ | `HTTP 403 (bot-protected / rate-limited)` |
+
+</details>
 
 ---
 
@@ -28,33 +35,33 @@
 
 | Repository | Stars | Latest Release | Last Push | Status |
 | :--- | :---: | :---: | :---: | :---: |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | 65,728 | `—` | 2025-11-12 | Active |
-| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 64,372 | `v8.4.249` | 2026-12-19 | Active |
-| [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31,140 | `—` | 2026-12-14 | Active |
-| [huggingface/lerobot](https://github.com/huggingface/lerobot) | 29,566 | `v0.7.1` | 2026-12-19 | Active |
-| [espressif/esp-idf](https://github.com/espressif/esp-idf) | 19,783 | `v6.1.1` | 2026-12-18 | Active |
-| [karpathy/micrograd](https://github.com/karpathy/micrograd) | 19,451 | `—` | 2026-08-03 | Active |
-| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 19,096 | `4.2.0` | 2026-12-19 | Active |
-| [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | 14,139 | `v2.9.2` | 2026-12-11 | Active |
-| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12,926 | `v1.4.0` | 2026-12-19 | Active |
-| [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) | 9,443 | `—` | 2026-12-19 | Active |
-| [kiloreux/awesome-robotics](https://github.com/kiloreux/awesome-robotics) | 7,363 | `—` | 2024-09-22 | Active |
-| [ros2/ros2](https://github.com/ros2/ros2) | 6,510 | `release-lyrical-20260807` | 2026-12-17 | Active |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | 65,777 | `—` | 2025-11-12 | Active |
+| [ultralytics/ultralytics](https://github.com/ultralytics/ultralytics) | 64,417 | `v8.4.251` | 2026-12-21 | Active |
+| [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31,162 | `—` | 2026-12-14 | Active |
+| [huggingface/lerobot](https://github.com/huggingface/lerobot) | 29,614 | `v0.7.1` | 2026-12-21 | Active |
+| [espressif/esp-idf](https://github.com/espressif/esp-idf) | 19,797 | `v6.1.1` | 2026-12-20 | Active |
+| [karpathy/micrograd](https://github.com/karpathy/micrograd) | 19,468 | `—` | 2026-08-03 | Active |
+| [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | 19,136 | `4.2.0` | 2026-12-21 | Active |
+| [DLR-RM/stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | 14,146 | `v2.9.2` | 2026-12-11 | Active |
+| [Farama-Foundation/Gymnasium](https://github.com/Farama-Foundation/Gymnasium) | 12,935 | `v1.4.0` | 2026-12-21 | Active |
+| [nhivp/Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) | 9,448 | `—` | 2026-12-19 | Active |
+| [kiloreux/awesome-robotics](https://github.com/kiloreux/awesome-robotics) | 7,365 | `—` | 2024-09-22 | Active |
+| [ros2/ros2](https://github.com/ros2/ros2) | 6,520 | `release-lyrical-20260807` | 2026-12-17 | Active |
 
 ---
 
 ## 3. Latest Free Robotics Papers (arXiv `cs.RO`)
 
-- **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](http://arxiv.org/abs/2612.29441v1)** — *Yiwei Lyu, Stefano Ambrogio, Ziyun Li et al.* (`2026-12-17`)
-- **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)** — *Eliot Xing, Eric Heiden, Miles Macklin* (`2026-12-17`)
-- **[What Your Policy Cannot See: Robot Data Curation via Observability Estimation](http://arxiv.org/abs/2612.29411v1)** — *Tian Gao, Zhengxu Yan, Anubha Mahajan et al.* (`2026-12-17`)
-- **[WAMology: What Matters in World Action Modeling](http://arxiv.org/abs/2612.29375v1)** — *Elie Aljalbout, Moritz Reuss, Alperen Degirmenci et al.* (`2026-12-17`)
-- **[DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](http://arxiv.org/abs/2612.29367v1)** — *Shuhong Zheng, Sushant Veer, Thomas Tian et al.* (`2026-12-17`)
+- **[Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis](http://arxiv.org/abs/2612.31359v1)** — *Yifan Lin, Bowen Li, Ziyong Ma et al.* (`2026-12-18`)
+- **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](http://arxiv.org/abs/2612.31345v1)** — *Rui Li, Zexin He, Chengkai Jin et al.* (`2026-12-18`)
+- **[Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds](http://arxiv.org/abs/2612.31283v1)** — *Jahan Zeb Gul* (`2026-12-18`)
+- **[Refusal Does Not Reliably Generalize When Models Are Embodied](http://arxiv.org/abs/2612.31228v1)** — *Christopher Leet, Achyutha Menon, Anton de la Fuente et al.* (`2026-12-18`)
+- **[Walking and Running on Yielding and Fluidizing Ground](http://arxiv.org/abs/2612.31180v1)** — *Feifei Qian, Tingnan Zhang, Chen Li et al.* (`2026-12-18`)
 
 ## 4. Latest Free Machine Learning Papers (arXiv `cs.LG`)
 
-- **[Self-Sparsifying Representations in Joint-Embedding Predictive Architectures](http://arxiv.org/abs/2612.29447v1)** — *Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer et al.* (`2026-12-17`)
-- **[Joint Discrete Diffusion](http://arxiv.org/abs/2612.29437v1)** — *Andreas Bjerregaard, Ole Winther* (`2026-12-17`)
-- **[Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes](http://arxiv.org/abs/2612.29435v1)** — *Zehao Chen, Guojun Liu* (`2026-12-17`)
-- **[Hybrid Analytic Differentiability for Physics Simulation](http://arxiv.org/abs/2612.29429v1)** — *Eliot Xing, Eric Heiden, Miles Macklin* (`2026-12-17`)
-- **[Executable annotations of SAE features](http://arxiv.org/abs/2612.29416v1)** — *Aditya N. Singh* (`2026-12-17`)
+- **[CaRP: Confidence and Reliability in Parsing](http://arxiv.org/abs/2612.31361v1)** — *Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey* (`2026-12-18`)
+- **[WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion](http://arxiv.org/abs/2612.31360v1)** — *Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat et al.* (`2026-12-18`)
+- **[Optimal Sequential Calibration](http://arxiv.org/abs/2612.31356v1)** — *Georgy Noarov* (`2026-12-18`)
+- **[Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](http://arxiv.org/abs/2612.31348v1)** — *Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli et al.* (`2026-12-18`)
+- **[One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](http://arxiv.org/abs/2612.31335v1)** — *Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski* (`2026-12-18`)
